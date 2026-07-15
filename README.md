@@ -23,7 +23,7 @@
 ### Skills & Technologies
 
 **Programming Languages:**<br>
-`Python` · `C` · `C++` · `SQL` · `Bash`
+`Python` · `C` · `C++` · `SQL` 
 
 **AI / ML:**<br>
 `PyTorch` · `Keras` · `OpenCV` · `Deep Learning` · `Scikit-Learn` · `NLP` · `Multimodal AI` · `SNNs` · `Model Deployment`
